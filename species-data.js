@@ -9819,6 +9819,7 @@ const SPECIES = [
   {
     id: "fasciata",
     sci: "Aquila fasciata",
+    ebirdCode: "boneag2",
     de: "Habichtsadler",
     en: "Bonelli's Eagle",
     frequency: "sehr_selten",
@@ -9835,6 +9836,7 @@ const SPECIES = [
   {
     id: "rufinus",
     sci: "Buteo rufinus",
+    ebirdCode: "lolbuz1",
     de: "Adlerbussard",
     en: "Long-legged Buzzard",
     frequency: "sehr_selten",
@@ -9851,6 +9853,7 @@ const SPECIES = [
   {
     id: "barbatus",
     sci: "Gypaetus barbatus",
+    ebirdCode: "lammer1",
     de: "Bartgeier",
     en: "Bearded Vulture",
     frequency: "sehr_selten",
@@ -9867,6 +9870,7 @@ const SPECIES = [
   {
     id: "rueppelli",
     sci: "Gyps rueppelli",
+    ebirdCode: "ruegri1",
     de: "Sperbergeier",
     en: "Rüppell's Griffon",
     frequency: "sehr_selten",
@@ -9883,6 +9887,7 @@ const SPECIES = [
   {
     id: "percnopterus",
     sci: "Neophron percnopterus",
+    ebirdCode: "egyvul1",
     de: "Schmutzgeier",
     en: "Egyptian Vulture",
     frequency: "sehr_selten",
@@ -9899,6 +9904,7 @@ const SPECIES = [
   {
     id: "angustirostris",
     sci: "Marmaronetta angustirostris",
+    ebirdCode: "martea1",
     de: "Marmelente",
     en: "Marbled Duck",
     frequency: "sehr_selten",
@@ -9915,6 +9921,7 @@ const SPECIES = [
   {
     id: "melanitta_stejnegeri",
     sci: "Melanitta stejnegeri",
+    ebirdCode: "whwsco1",
     de: "Kamtschatkasamtente",
     en: "Stejneger's Scoter",
     frequency: "sehr_selten",
@@ -9931,6 +9938,7 @@ const SPECIES = [
   {
     id: "leucocephala",
     sci: "Oxyura leucocephala",
+    ebirdCode: "whhduc1",
     de: "Weißkopf-Ruderente",
     en: "White-headed Duck",
     frequency: "sehr_selten",
@@ -9947,6 +9955,7 @@ const SPECIES = [
   {
     id: "stelleri",
     sci: "Polysticta stelleri",
+    ebirdCode: "steeid",
     de: "Scheckente",
     en: "Steller's Eider",
     frequency: "sehr_selten",
@@ -9963,6 +9972,7 @@ const SPECIES = [
   {
     id: "formosa",
     sci: "Sibirionetta formosa",
+    ebirdCode: "baitea",
     de: "Gluckente",
     en: "Baikal Teal",
     frequency: "sehr_selten",
@@ -9979,6 +9989,7 @@ const SPECIES = [
   {
     id: "melba",
     sci: "Tachymarptis melba",
+    ebirdCode: "alpswi1",
     de: "Alpensegler",
     en: "Alpine Swift",
     frequency: "selten",
@@ -9995,6 +10006,7 @@ const SPECIES = [
   {
     id: "aegyptius",
     sci: "Caprimulgus aegyptius",
+    ebirdCode: "egynig1",
     de: "Pharaonennachtschwalbe",
     en: "Egyptian Nightjar",
     frequency: "sehr_selten",
@@ -10011,6 +10023,7 @@ const SPECIES = [
   {
     id: "asiaticus",
     sci: "Anarhynchus asiaticus",
+    ebirdCode: "casplo1",
     de: "Wermutregenpfeifer",
     en: "Caspian Plover",
     frequency: "sehr_selten",
@@ -10027,6 +10040,7 @@ const SPECIES = [
   {
     id: "mongolus",
     sci: "Anarhynchus mongolus",
+    ebirdCode: "lessap2",
     de: "Mongolenregenpfeifer",
     en: "Siberian Sand-Plover",
     frequency: "sehr_selten",
@@ -10043,6 +10057,7 @@ const SPECIES = [
   {
     id: "gregarius",
     sci: "Vanellus gregarius",
+    ebirdCode: "soclap1",
     de: "Steppenkiebitz",
     en: "Sociable Lapwing",
     frequency: "sehr_selten",
@@ -10059,6 +10074,7 @@ const SPECIES = [
   {
     id: "cursor",
     sci: "Cursorius cursor",
+    ebirdCode: "crccou1",
     de: "Rennvogel",
     en: "Cream-colored Courser",
     frequency: "sehr_selten",
@@ -10075,6 +10091,7 @@ const SPECIES = [
   {
     id: "nordmanni",
     sci: "Glareola nordmanni",
+    ebirdCode: "blwpra1",
     de: "Schwarzflügel-Brachschwalbe",
     en: "Black-winged Pratincole",
     frequency: "sehr_selten",
@@ -10091,6 +10108,7 @@ const SPECIES = [
   {
     id: "ichthyaetus",
     sci: "Ichthyaetus ichthyaetus",
+    ebirdCode: "gbhgul2",
     de: "Fischmöwe",
     en: "Pallas's Gull",
     frequency: "sehr_selten",
@@ -10107,6 +10125,7 @@ const SPECIES = [
   {
     id: "smithsonianus",
     sci: "Larus smithsonianus",
+    ebirdCode: "amhgul1",
     de: "Kanadamöwe",
     en: "American Herring Gull",
     frequency: "sehr_selten",
@@ -10123,6 +10142,7 @@ const SPECIES = [
   {
     id: "eburnea",
     sci: "Pagophila eburnea",
+    ebirdCode: "ivogul",
     de: "Elfenbeinmöwe",
     en: "Ivory Gull",
     frequency: "sehr_selten",
@@ -10139,6 +10159,7 @@ const SPECIES = [
   {
     id: "solitaria",
     sci: "Gallinago solitaria",
+    ebirdCode: "solsni1",
     de: "Einsiedlerbekassine",
     en: "Solitary Snipe",
     frequency: "sehr_selten",
@@ -10155,6 +10176,7 @@ const SPECIES = [
   {
     id: "numenius_tenuirostris",
     sci: "Numenius tenuirostris",
+    ebirdCode: "slbcur",
     de: "Dünnschnabel-Brachvogel",
     en: "Slender-billed Curlew",
     frequency: "sehr_selten",
@@ -10171,6 +10193,7 @@ const SPECIES = [
   {
     id: "biarmicus",
     sci: "Falco biarmicus",
+    ebirdCode: "lanfal1",
     de: "Lannerfalke",
     en: "Lanner Falcon",
     frequency: "sehr_selten",
@@ -10187,6 +10210,7 @@ const SPECIES = [
   {
     id: "cherrug",
     sci: "Falco cherrug",
+    ebirdCode: "sakfal1",
     de: "Würgfalke",
     en: "Saker Falcon",
     frequency: "sehr_selten",
@@ -10203,6 +10227,7 @@ const SPECIES = [
   {
     id: "eleonorae",
     sci: "Falco eleonorae",
+    ebirdCode: "elefal1",
     de: "Eleonorenfalke",
     en: "Eleonora's Falcon",
     frequency: "sehr_selten",
@@ -10219,6 +10244,7 @@ const SPECIES = [
   {
     id: "virgo",
     sci: "Grus virgo",
+    ebirdCode: "demcra1",
     de: "Jungfernkranich",
     en: "Demoiselle Crane",
     frequency: "sehr_selten",
@@ -10235,6 +10261,7 @@ const SPECIES = [
   {
     id: "alleni",
     sci: "Porphyrio alleni",
+    ebirdCode: "allgal1",
     de: "Bronzesultanshuhn",
     en: "Allen's Gallinule",
     frequency: "sehr_selten",
@@ -10251,6 +10278,7 @@ const SPECIES = [
   {
     id: "macqueenii",
     sci: "Chlamydotis macqueenii",
+    ebirdCode: "macbus1",
     de: "Steppenkragentrappe",
     en: "Asian Houbara",
     frequency: "sehr_selten",
@@ -10267,6 +10295,7 @@ const SPECIES = [
   {
     id: "tarda",
     sci: "Otis tarda",
+    ebirdCode: "grebus1",
     de: "Großtrappe",
     en: "Great Bustard",
     frequency: "selten",
@@ -10283,6 +10312,7 @@ const SPECIES = [
   {
     id: "alauda_leucoptera",
     sci: "Alauda leucoptera",
+    ebirdCode: "whwlar1",
     de: "Weißflügellerche",
     en: "White-winged Lark",
     frequency: "sehr_selten",
@@ -10299,6 +10329,7 @@ const SPECIES = [
   {
     id: "bimaculata",
     sci: "Melanocorypha bimaculata",
+    ebirdCode: "bimlar1",
     de: "Bergkalanderlerche",
     en: "Bimaculated Lark",
     frequency: "sehr_selten",
@@ -10315,6 +10346,7 @@ const SPECIES = [
   {
     id: "yeltoniensis",
     sci: "Melanocorypha yeltoniensis",
+    ebirdCode: "blalar1",
     de: "Schwarzsteppenlerche",
     en: "Black Lark",
     frequency: "sehr_selten",
@@ -10331,6 +10363,7 @@ const SPECIES = [
   {
     id: "dauuricus",
     sci: "Coloeus dauuricus",
+    ebirdCode: "daujac1",
     de: "Elsterdohle",
     en: "Daurian Jackdaw",
     frequency: "sehr_selten",
@@ -10363,6 +10396,7 @@ const SPECIES = [
   {
     id: "lagopodum",
     sci: "Delichon lagopodum",
+    ebirdCode: "comhom2",
     de: "Ostasiatische Mehlschwalbe",
     en: "Siberian House-Martin",
     frequency: "sehr_selten",
@@ -10379,6 +10413,7 @@ const SPECIES = [
   {
     id: "cypriaca",
     sci: "Oenanthe cypriaca",
+    ebirdCode: "cypwhe1",
     de: "Zypernsteinschmätzer",
     en: "Cyprus Wheatear",
     frequency: "sehr_selten",
@@ -10395,6 +10430,7 @@ const SPECIES = [
   {
     id: "prunella_atrogularis",
     sci: "Prunella atrogularis",
+    ebirdCode: "bltacc1",
     de: "Schwarzkehlbraunelle",
     en: "Black-throated Accentor",
     frequency: "sehr_selten",
@@ -10411,6 +10447,7 @@ const SPECIES = [
   {
     id: "cantillans",
     sci: "Curruca cantillans",
+    ebirdCode: "easwar1",
     de: "Weißbart-Grasmücke",
     en: "Eastern Subalpine Warbler",
     frequency: "sehr_selten",
@@ -10427,6 +10464,7 @@ const SPECIES = [
   {
     id: "nana",
     sci: "Curruca nana",
+    ebirdCode: "asdwar1",
     de: "Wüstengrasmücke",
     en: "Asian Desert Warbler",
     frequency: "sehr_selten",
@@ -10443,6 +10481,7 @@ const SPECIES = [
   {
     id: "subalpina",
     sci: "Curruca subalpina",
+    ebirdCode: "subwar8",
     de: "Ligurien-Bartgrasmücke",
     en: "Moltoni's Warbler",
     frequency: "sehr_selten",
@@ -10459,6 +10498,7 @@ const SPECIES = [
   {
     id: "dauma",
     sci: "Zoothera dauma",
+    ebirdCode: "scathr8",
     de: "Erddrossel",
     en: "Scaly Thrush",
     frequency: "sehr_selten",
@@ -10475,6 +10515,7 @@ const SPECIES = [
   {
     id: "onocrotalus",
     sci: "Pelecanus onocrotalus",
+    ebirdCode: "grwpel1",
     de: "Rosapelikan",
     en: "Great White Pelican",
     frequency: "sehr_selten",
@@ -10491,6 +10532,7 @@ const SPECIES = [
   {
     id: "aethiopicus",
     sci: "Threskiornis aethiopicus",
+    ebirdCode: "sacibi2",
     de: "Pharaonenibis",
     en: "African Sacred Ibis",
     frequency: "sehr_selten",
@@ -10507,6 +10549,7 @@ const SPECIES = [
   {
     id: "oceanicus",
     sci: "Oceanites oceanicus",
+    ebirdCode: "wispet",
     de: "Buntfuß-Sturmschwalbe",
     en: "Wilson's Storm-Petrel",
     frequency: "sehr_selten",
@@ -10523,6 +10566,7 @@ const SPECIES = [
   {
     id: "gravis",
     sci: "Ardenna gravis",
+    ebirdCode: "greshe",
     de: "Kappensturmtaucher",
     en: "Great Shearwater",
     frequency: "sehr_selten",
@@ -10539,6 +10583,7 @@ const SPECIES = [
   {
     id: "calonectris_borealis",
     sci: "Calonectris borealis",
+    ebirdCode: "corshe1",
     de: "Corysturmtaucher",
     en: "Cory's Shearwater",
     frequency: "sehr_selten",
@@ -10555,6 +10600,7 @@ const SPECIES = [
   {
     id: "baroli",
     sci: "Puffinus baroli",
+    ebirdCode: "litshe1",
     de: "Barolosturmtaucher",
     en: "Barolo Shearwater",
     frequency: "sehr_selten",
@@ -10571,6 +10617,7 @@ const SPECIES = [
   {
     id: "mauretanicus",
     sci: "Puffinus mauretanicus",
+    ebirdCode: "balshe1",
     de: "Balearensturmtaucher",
     en: "Balearic Shearwater",
     frequency: "sehr_selten",
@@ -10603,6 +10650,7 @@ const SPECIES = [
   {
     id: "poliocephalus",
     sci: "Porphyrio poliocephalus",
+    ebirdCode: "purswa3",
     de: "Graukopf-Purpurhuhn",
     en: "Grey-headed Swamphen",
     frequency: "sehr_selten",
@@ -10619,6 +10667,7 @@ const SPECIES = [
   {
     id: "crispus",
     sci: "Pelecanus crispus",
+    ebirdCode: "dalpel1",
     de: "Krauskopfpelikan",
     en: "Dalmatian Pelican",
     frequency: "sehr_selten",
@@ -10635,6 +10684,7 @@ const SPECIES = [
   {
     id: "rufescens",
     sci: "Alaudala rufescens",
+    ebirdCode: "mstlar1",
     de: "Stummellerche",
     en: "Lesser Short-toed Lark",
     frequency: "sehr_selten",
@@ -10651,6 +10701,7 @@ const SPECIES = [
   {
     id: "solitarius",
     sci: "Monticola solitarius",
+    ebirdCode: "burthr",
     de: "Blaumerle",
     en: "Blue Rock Thrush",
     frequency: "sehr_selten",
@@ -10699,6 +10750,7 @@ const SPECIES = [
   {
     id: "rhea_americana",
     sci: "Rhea americana",
+    ebirdCode: "grerhe1",
     de: "Nandu",
     en: "Greater Rhea",
     frequency: "sehr_selten",
@@ -10715,6 +10767,7 @@ const SPECIES = [
   {
     id: "atratus",
     sci: "Cygnus atratus",
+    ebirdCode: "blkswa",
     de: "Schwarzschwan",
     en: "Black Swan",
     frequency: "sehr_selten",
@@ -10731,6 +10784,7 @@ const SPECIES = [
   {
     id: "leucophrys",
     sci: "Callonetta leucophrys",
+    ebirdCode: "rintea1",
     de: "Rotschulterente",
     en: "Ringed Teal",
     frequency: "sehr_selten",
@@ -10747,6 +10801,7 @@ const SPECIES = [
   {
     id: "poecilorhyncha",
     sci: "Anas poecilorhyncha",
+    ebirdCode: "isbduc1",
     de: "Indien-Fleckschnabelente",
     en: "Indian Spot-billed Duck",
     frequency: "sehr_selten",
@@ -10763,6 +10818,7 @@ const SPECIES = [
   {
     id: "rubripes",
     sci: "Anas rubripes",
+    ebirdCode: "ambduc",
     de: "Dunkelente",
     en: "American Black Duck",
     frequency: "sehr_selten",
@@ -10779,6 +10835,7 @@ const SPECIES = [
   {
     id: "bahamensis",
     sci: "Anas bahamensis",
+    ebirdCode: "whcpin",
     de: "Bahamaente",
     en: "White-cheeked Pintail",
     frequency: "sehr_selten",
@@ -10795,6 +10852,7 @@ const SPECIES = [
   {
     id: "aythya_americana",
     sci: "Aythya americana",
+    ebirdCode: "redhea",
     de: "Rotkopfente",
     en: "Redhead",
     frequency: "sehr_selten",
@@ -10811,6 +10869,7 @@ const SPECIES = [
   {
     id: "cucullatus",
     sci: "Lophodytes cucullatus",
+    ebirdCode: "hoomer",
     de: "Kappensäger",
     en: "Hooded Merganser",
     frequency: "sehr_selten",
@@ -10827,6 +10886,7 @@ const SPECIES = [
   {
     id: "alchata",
     sci: "Pterocles alchata",
+    ebirdCode: "pitsan1",
     de: "Spießflughuhn",
     en: "Pin-tailed Sandgrouse",
     frequency: "sehr_selten",
@@ -10843,6 +10903,7 @@ const SPECIES = [
   {
     id: "senegalensis",
     sci: "Spilopelia senegalensis",
+    ebirdCode: "laudov1",
     de: "Palmtaube",
     en: "Laughing Dove",
     frequency: "sehr_selten",
@@ -10859,6 +10920,7 @@ const SPECIES = [
   {
     id: "ruber",
     sci: "Phoenicopterus ruber",
+    ebirdCode: "grefla2",
     de: "Kubaflamingo",
     en: "American Flamingo",
     frequency: "sehr_selten",
@@ -10875,6 +10937,7 @@ const SPECIES = [
   {
     id: "spinosus",
     sci: "Vanellus spinosus",
+    ebirdCode: "spwlap1",
     de: "Spornkiebitz",
     en: "Spur-winged Lapwing",
     frequency: "sehr_selten",
@@ -10907,6 +10970,7 @@ const SPECIES = [
   {
     id: "alba",
     sci: "Platalea alba",
+    ebirdCode: "afrspo1",
     de: "Rotgesichtlöffler",
     en: "African Spoonbill",
     frequency: "sehr_selten",
@@ -10923,6 +10987,7 @@ const SPECIES = [
   {
     id: "ardea_melanocephala",
     sci: "Ardea melanocephala",
+    ebirdCode: "blhher1",
     de: "Schwarzhalsreiher",
     en: "Black-headed Heron",
     frequency: "sehr_selten",
@@ -10939,6 +11004,7 @@ const SPECIES = [
   {
     id: "egretta_tricolor",
     sci: "Egretta tricolor",
+    ebirdCode: "triher",
     de: "Dreifarbenreiher",
     en: "Tricolored Heron",
     frequency: "sehr_selten",
@@ -10955,6 +11021,7 @@ const SPECIES = [
   {
     id: "pelecanus_rufescens",
     sci: "Pelecanus rufescens",
+    ebirdCode: "pibpel1",
     de: "Rötelpelikan",
     en: "Pink-backed Pelican",
     frequency: "sehr_selten",
@@ -10971,6 +11038,7 @@ const SPECIES = [
   {
     id: "leucoryphus",
     sci: "Haliaeetus leucoryphus",
+    ebirdCode: "pafeag1",
     de: "Bindenseeadler",
     en: "Pallas's Fish Eagle",
     frequency: "sehr_selten",
@@ -10987,6 +11055,7 @@ const SPECIES = [
   {
     id: "leucocephalus",
     sci: "Haliaeetus leucocephalus",
+    ebirdCode: "baleag",
     de: "Weißkopf-Seeadler",
     en: "Bald Eagle",
     frequency: "sehr_selten",
@@ -11003,6 +11072,7 @@ const SPECIES = [
   {
     id: "virginianus",
     sci: "Bubo virginianus",
+    ebirdCode: "grhowl",
     de: "Virginiauhu",
     en: "Great Horned Owl",
     frequency: "sehr_selten",
@@ -11019,6 +11089,7 @@ const SPECIES = [
   {
     id: "oratrix",
     sci: "Amazona oratrix",
+    ebirdCode: "yehpar",
     de: "Gelbkopfamazone",
     en: "Yellow-headed Amazon",
     frequency: "sehr_selten",
@@ -11035,6 +11106,7 @@ const SPECIES = [
   {
     id: "aestiva",
     sci: "Amazona aestiva",
+    ebirdCode: "bufpar",
     de: "Blaustirnamazone",
     en: "Turquoise-fronted Amazon",
     frequency: "sehr_selten",
@@ -11051,6 +11123,7 @@ const SPECIES = [
   {
     id: "cyanopica_cyanus",
     sci: "Cyanopica cyanus",
+    ebirdCode: "azwmag2",
     de: "Azurelster",
     en: "Azure-winged Magpie",
     frequency: "sehr_selten",
@@ -11067,6 +11140,7 @@ const SPECIES = [
   {
     id: "sturninus",
     sci: "Agropsar sturninus",
+    ebirdCode: "dausta1",
     de: "Mongolenstar",
     en: "Daurian Starling",
     frequency: "sehr_selten",
@@ -11083,6 +11157,7 @@ const SPECIES = [
   {
     id: "hortulorum",
     sci: "Turdus hortulorum",
+    ebirdCode: "gybthr1",
     de: "Amurdrossel",
     en: "Grey-backed Thrush",
     frequency: "sehr_selten",
@@ -11099,6 +11174,7 @@ const SPECIES = [
   {
     id: "sibiricus",
     sci: "Carpodacus sibiricus",
+    ebirdCode: "lotros1",
     de: "Meisengimpel",
     en: "Long-tailed Rosefinch",
     frequency: "sehr_selten",
@@ -11115,6 +11191,7 @@ const SPECIES = [
   {
     id: "cioides",
     sci: "Emberiza cioides",
+    ebirdCode: "meabun1",
     de: "Wiesenammer",
     en: "Meadow Bunting",
     frequency: "sehr_selten",
@@ -11147,6 +11224,7 @@ const SPECIES = [
   {
     id: "iliaca",
     sci: "Passerella iliaca",
+    ebirdCode: "foxspa",
     de: "Fuchsammer",
     en: "Fox Sparrow",
     frequency: "sehr_selten",
@@ -11163,6 +11241,7 @@ const SPECIES = [
   {
     id: "zonotrichia_leucophrys",
     sci: "Zonotrichia leucophrys",
+    ebirdCode: "whcspa",
     de: "Dachsammer",
     en: "White-crowned Sparrow",
     frequency: "sehr_selten",
@@ -11179,6 +11258,7 @@ const SPECIES = [
   {
     id: "cyanea",
     sci: "Passerina cyanea",
+    ebirdCode: "indbun",
     de: "Indigofink",
     en: "Indigo Bunting",
     frequency: "sehr_selten",
@@ -11195,6 +11275,7 @@ const SPECIES = [
   {
     id: "amoena",
     sci: "Passerina amoena",
+    ebirdCode: "lazbun",
     de: "Lazulifink",
     en: "Lazuli Bunting",
     frequency: "sehr_selten",
